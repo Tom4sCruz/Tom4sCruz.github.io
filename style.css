@@ -1,0 +1,63 @@
+body ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Style the top bar */
+.topbar {
+    display: flex;
+    justify-content: right; /* Centers items */
+    align-items: center;
+    padding: 10px 0;
+    width: 100%;
+    z-index: 1000; /* Ensures it stays above content */
+}
+.topbar li {
+    margin: 0;
+}
+.topbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 10px;
+    transition: 0.3s ease-in-out;
+}
+.topbar a:hover {
+    background-color: #555;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Style the explore buttons */
+.explore {
+    text-decoration: none;
+    margin: 50px;
+    color:#444444;
+    transition: 0.3s;
+}
+.explore:hover {
+    text-decoration: underline;
+    color:#818181;
+
+}
+
+.quote 
+{
+    text-align: center;
+    font-size: 20px;
+}
+.quote-author
+{
+    font-style: italic;
+    text-align: center;
+    font-size: 16px;
+
+}
+
+#welcome
+{
+    font-style: italic;
+    text-align: center;
+}
