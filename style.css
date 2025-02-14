@@ -1,63 +1,142 @@
+
 body ul {
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-/* Style the top bar */
+footer {
+    margin-bottom: 2.5cm;
+    padding-top: 5px;
+}
+
+/* COLUMN */
+.column {
+    display: inline-block;
+}
+.column p {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.column li {
+    padding: 5px 15px;
+}
+.column a {
+    text-decoration: none;
+    color: #444444;
+}
+.column a:hover {
+    color: #818181;
+}
+
 .topbar {
     display: flex;
-    justify-content: right; /* Centers items */
+    justify-content: space-between;
     align-items: center;
-    padding: 10px 0;
-    width: 100%;
-    z-index: 1000; /* Ensures it stays above content */
+    padding: 0px 0px;
 }
-.topbar li {
-    margin: 0;
-}
-.topbar a {
+
+.logo {
+    font-family: 'Pacifico', cursive;
     text-decoration: none;
     color: black;
-    font-size: 15px;
-    font-weight: bold;
-    padding: 10px 10px;
-    transition: 0.3s ease-in-out;
-}
-.topbar a:hover {
-    background-color: #555;
-    color: white;
-    border-radius: 5px;
+    font-size: 35px;
+    margin-left: 15px;
+    transition: 0.15s;
+
 }
 
-/* Style the explore buttons */
-.explore {
+/*NAV-LINKS*/
+.nav-links {
+    display: flex;
+    margin: 5px;
+}
+.nav-links li {
+    margin: 5px;
+}
+.nav-links a {
+    color: #555;
     text-decoration: none;
-    margin: 50px;
-    color:#444444;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 25px;
+    transition: 0.15s;
+}
+.nav-links a:hover {
+    color: white;
+    background-color: #555;
+    border-radius: 25px;
+}
+
+/* CATEGORY */
+.category {
+    padding: 0 10px;
+    padding-bottom: 5px;
+    background-color: #002b50;
+    margin: 10px 0;
+}
+.category h3{
+    font-style: italic;
+    color: white;
+    padding-top: 10px;
+}
+.category a{
+    text-decoration: none;
+    color:#818181;
     transition: 0.3s;
 }
-.explore:hover {
+.category a:hover {
     text-decoration: underline;
-    color:#818181;
-
+    color:#FFFFFF;
+}
+.category img {
+    color: whitesmoke;
+    background-color: #818181;
 }
 
-.quote 
-{
+/* QUOTE */
+.quote {
     text-align: center;
     font-size: 20px;
 }
-.quote-author
-{
+.quote-author {
     font-style: italic;
     text-align: center;
     font-size: 16px;
 
 }
 
-#welcome
-{
+#welcome {
+    font-size: 30px;
+    font-weight: bold;
     font-style: italic;
     text-align: center;
+    padding: 10px 0;
+}
+
+/* INTRO */
+.intro {
+    background-color: #002b50;
+    color: white;
+    padding: 10px;
+}
+.intro h3 {
+    text-align: right;
+    padding-right: 20px;
+    color: white;
+    margin: 0;
+    padding-bottom: 10px;
+    margin-top: 5px;
+}
+.intro p {
+    color: white;
+    width: 13.75cm;
+    height: auto;
+}
+.intro div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
 }

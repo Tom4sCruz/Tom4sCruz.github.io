@@ -3,31 +3,80 @@
     <head>
         <title>My Portfolio - Homepage</title>
         <link rel="stylesheet" href="style.css">
-    </head>
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
     <body>
-        <ul class="topbar">
-            <li><a href="./index1.html">Homepage</a></li>
-            <li><a href="./about.html">About Me</a></li>
-            <li><a href="./projects.html">Projects</a></li>
-            <li><a href="./edu.html">Edu</a></li>
-        </ul>
+        <!-- Top Bar -->
+        <nav class="topbar">
+            <a href="index.html" class="logo">
+                Tomás Cruz
+            </a>
+    
+            <ul class="nav-links">
+                <li><a href="./about.html">About Me</a></li>
+                <li><a href="./projects.html">Projects</a></li>
+                <li><a href="./edu.html">Edu</a></li>
+            </ul>
+        </nav>
 
-        <h1 id="welcome">Welcome to my Portfolio</h1>
+        <!-- Welcome Message -->
+        <div id="welcome">
+            Welcome to my Portfolio
+        </div>
 
-        <h2><i>Progress is built on mistakes and relentless curiosity.</i></h2>
-        <p>I'm a software developer that is passionate about creating: from Hardware to Software, from Robots to AI. I experiment with physical simulations trying to teach and learn along the way.</p>
+        <!-- Introduction -->
+        <section class="intro">
+            <h3>"Progress is built on mistakes and relentless curiosity."</h3>
+            
+            <div>
+                <img src="ToAdd.png" alt="Spaceship (Blender)">
+                <p>
+                    I'm a software developer that is passionate about creating: from Hardware to Software, from Robots to AI. 
+                    I experiment with physical simulations, trying to teach and learn along the way.
+                </p>
+            </div>
+        </section>
+        <div class="homepage-articles">
+            <!-- Projects -->
+            <article class="category">
+                <h3>Projects I've done!</h3>
+                <img src="ToAdd.png" alt="Projects">
+                <p><a href="./projects.html" class="">Explore My Projects ></a></p>
+            </article>
+            
+            <!-- Notes -->
+            <article class="category">
+                <h3>I also make notes and post them!</h3>
+                <img src="ToAdd.png" alt="Person programming Drone">
+                <p><a href="./edu.html">Read My Notes & Interact with Simulations ></a></p>
+            </article>
+            
+            <!-- Art-->
+            <article class="category">
+                <h3>Somethings I consider art...</h3>
+                <img src="ToAdd.png" alt="Scientists colliding particles: Black Hole and blackboard (Blender)">
+                <p><a href="./art.html">See My Art ></a></p>
+            </article>
+        </div>
+
+
+        <footer class="footer">
+            <article>
+                <h3 class="quote"><i>"I have not failed. I've just found 10,000 ways that won't work."</i></h3>
+                <p class="quote-author">- Thomas Edison</p>
+            </article>
+            <div>
+                <div class="column">
+                    <p class="contacts-title">Social</p>
+                    <ul class="contacts-list">
+                        <li><a href="https://github.com">GitHub</a></li>
+                        <li><a href="https://linkedin.com">LinkedIn</a></li>
+                        <li><a href="gmail.com">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
         
-        <p><b>*3 or 4 Projects that you're proud of*</b></p>
-
-        <img src="https://via.placeholder.com/300x200?text=Coming+Soon" alt="Spaceship (Blender)">
-        <p><a href="./projects.html" class="explore">Explore My Projects ></a></p>
-        <img src="https://via.placeholder.com/300x200?text=Coming+Soon" alt="Person programming Drone (Blender)">
-        <p><a href="./edu.html" class="explore">Read My Notes ></a></p>
-        <img src="https://via.placeholder.com/300x200?text=Coming+Soon" alt="Scientists colliding particles w/ Black Hole and Black board (Blender)">
-        <p><a href="./edu.html" class="explore">Interact with Fun Simulations ></a></p>
-
-        <h3 class="quote"><i>"I have not failed. I've just found 10,000 ways that won't work."</i></h3>
-        <p class="quote-author">- Thomas Edison</p>
 
     </body>
 </html>
