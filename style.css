@@ -1,6 +1,7 @@
 body, ul {
     margin: 0;
     padding: 0;
+    color: white;
 }
 body {
     background-color: #1B262C;
@@ -138,9 +139,10 @@ footer {
 }
 .intro section h3 {
     color: white;
+    font-size: 40px;
     margin: 0;
     padding-bottom: 10px;
-    margin-top: 5px;
+    margin-top: 25px;
 }
 .intro section p {
     color: white;
@@ -199,4 +201,57 @@ footer {
 .thumbnail {
     text-align: center;
     padding: 50px 0;
+}
+
+/*__About Me__ */
+.about-me-intro {
+    background-color: #151d2263;
+    border-radius: 25px;
+    margin: 50px 35px;
+    margin-top: 75px;
+    padding: 0 20px;
+}
+.about-me-intro h1 {
+    padding: 10px 0;
+    margin: 0;
+    font-size: 50px;
+}
+.about-me-intro p {
+    font-size: 18px;
+    padding: 10px 0;
+    padding-bottom: 30px;
+    margin: 0;
+}
+
+/* BACKGROUND & SKILLS */
+#background-skills {
+    margin: 0 35px;
+    margin-bottom: 25px;
+    padding: 0 20px;
+}
+.about-me-bio {
+    background-color: #151d2263;
+    border-radius: 25px;
+    margin: 0 35px;
+    padding: 0 20px;
+}
+.about-me-bio h2 {
+    padding: 0;
+    margin: 0;
+    font-size: 40px;
+    padding: 10px 0;
+}
+.about-me-bio p {
+    font-size: 18px;
+}
+.about-me-bio h4 {
+    font-size: 28px;
+}
+
+.timeline {
+    padding: 25px 0;
+}
+
+.about-me-skill-list div {
+    background-color: #151d2263;
 }
