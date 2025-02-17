@@ -84,3 +84,36 @@ I have some goals that I prefer to maintain private, but others include:
 - Fun w/ no purpose whatsoever
 
 \*Creating a horizontal scroll with the projects and their respective thumbnails\*
+
+
+style.css
+
+/* CATEGORY */
+.category {
+    padding: 0px;
+    padding-bottom: 5px;
+    background-color: #002b50;
+    margin: 0px 0;
+}
+.category h3{
+    font-style: italic;
+    color: white;
+    padding-top: 10px;
+}
+.category a{
+    text-decoration: none;
+    color:#818181;
+    transition: 0.3s;
+}
+.category a:hover {
+    text-decoration: underline;
+    color:#FFFFFF;
+}
+.category img {
+    color: whitesmoke;
+    background-color: #818181;
+}
+
+.category h3 {
+    background-color: green;
+}
