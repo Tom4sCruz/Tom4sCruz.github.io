@@ -236,22 +236,42 @@ footer {
     padding: 0 20px;
 }
 .about-me-bio h2 {
-    padding: 0;
+    padding: 20px 0;
     margin: 0;
     font-size: 40px;
-    padding: 10px 0;
 }
 .about-me-bio p {
     font-size: 18px;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20px;
 }
 .about-me-bio h4 {
     font-size: 28px;
 }
 
 .timeline {
-    padding: 25px 0;
+    padding: 10px 0;
+    padding-bottom: 20px;
+}
+
+.about-me-skill-list {
+    display: flex;
+    justify-content: space-between;
+    padding: 35px;
+    width: 875px;
 }
 
 .about-me-skill-list div {
     background-color: #151d2263;
+    border-radius: 25px;
+}
+.about-me-skill-list div h2 {
+    margin: 0;
+    padding: 20px;
+}
+.about-me-skill-list ul {
+    margin: 0;
+    padding-left: 20px;
+    padding-bottom: 20px;
 }
